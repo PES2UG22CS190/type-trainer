@@ -1,3 +1,5 @@
+### I am bored and I'm gonna edit this to make a PR
+
 # Project: Vibe Typing Speed Trainer 2025
 
 ## Overview
